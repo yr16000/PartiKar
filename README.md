@@ -7,6 +7,19 @@ Team: Ahmed El Khouly, Yanis Rabia.
 Owners publish their car with availability dates and a price. Renters search
 by place and date, send a booking request, and leave a review after the rental.
 
+## Screenshots
+
+From search to booking request:
+
+![Search, car page and booking request](docs/demo.gif)
+
+| Search results | Car page | My bookings |
+|---|---|---|
+| ![Search results](docs/search.png) | ![Car page](docs/car.png) | ![My bookings](docs/reservations.png) |
+
+Recorded on a local instance with demo data. Car photos: Wikimedia Commons
+(public domain / CC0).
+
 ## Features
 
 - Account creation and login (JWT), confirmation emails
